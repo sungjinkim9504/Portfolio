@@ -149,6 +149,17 @@
   .bq { font-size: 9.5px; fill: var(--ink-3); }
   .ln { stroke: #8b928f; stroke-width: 1.3; fill: none; }
 </style>
+<style>
+  /* 간결판: 글자를 조금 키우고 여백을 넉넉히 */
+  body { font-size: 10.4pt; }
+  .lead { font-size: 10.6pt; margin-bottom: 8mm; }
+  td { padding: 3mm 2.5mm; font-size: 9.6pt; }
+  .small { font-size: 9.4pt; }
+  ul.dots li { margin: 1.4mm 0; }
+  .big-list { margin: 0; padding: 0; list-style: none; }
+  .big-list li { display: grid; grid-template-columns: 30mm 1fr; gap: 4mm; padding: 3.6mm 0; border-bottom: 1px solid var(--line-2); font-size: 10.4pt; }
+  .big-list li b { color: var(--jade); font-family: Consolas, "Noto Sans KR", monospace; font-size: 9pt; padding-top: .6mm; }
+</style>
 </head>
 <body>
 
@@ -161,703 +172,439 @@
     <p style="font-size:15pt; font-weight:700">김성진 <span style="font-size:10pt; font-weight:400; color:#9aa3a0">/ Kim Sung Jin</span></p>
     <span class="seal">성진</span>
   </div>
-  <p style="margin-top:4mm; font-size:10.5pt; color:#cfd5d2; max-width:150mm">웹에 있는 기능을 스마트폰 앱으로 옮기고, 터치·GPS·뒤로가기처럼 휴대폰에서만 생기는 문제까지 마무리하는 .NET MAUI 앱 개발자.</p>
+  <p style="margin-top:4mm; font-size:11pt; color:#cfd5d2">웹 기능을 스마트폰 앱으로 옮기는 .NET MAUI 앱 개발자</p>
   <div class="phones">
-    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="장소 추천 지도" /></figure>
-    <figure class="phone"><img src="../img/screens/today-chips.jpg" alt="오늘의 추천" /></figure>
-    <figure class="phone"><img src="../img/screens/festival-detail.jpg" alt="축제 상세" /></figure>
+    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="" /></figure>
+    <figure class="phone"><img src="../img/screens/today-chips.jpg" alt="" /></figure>
+    <figure class="phone"><img src="../img/screens/festival-detail.jpg" alt="" /></figure>
   </div>
   <div class="bottom">
-    <span>C# · .NET MAUI Blazor Hybrid · JS interop<br />Android · Windows · REST API 연동</span>
-    <span style="text-align:right">JAMBOX · TEAM NEUROMIN<br />2026.09 — 2026.12</span>
+    <span>C# · .NET MAUI Blazor Hybrid · JS interop</span>
+    <span style="text-align:right">JAMBOX · 2026.09 — 12</span>
   </div>
 </section>
 
-<!-- 02 리크루터 브리프 -->
+<!-- 02 브리프 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">01 / RECRUITER BRIEF</p>
-  <h2 class="title">30초 안에 보는 나의 강점</h2>
-  <p class="lead">기술 이름보다, 맡은 범위와 그 범위에서 내린 판단을 먼저 적었습니다.</p>
+  <p class="eyebrow mono">01 / BRIEF</p>
+  <h2 class="title">한눈에 보기</h2>
+  <p class="lead">팀 프로젝트 잼박스에서 모바일 앱을 혼자 맡았습니다.</p>
 
-  <div class="grid2" style="grid-template-columns: 1.15fr 1fr; align-items:stretch">
-    <div>
+  <div class="grid2" style="grid-template-columns: 1.1fr 1fr; align-items:stretch">
+    <div style="display:flex; flex-direction:column; justify-content:center">
       <p class="label">POSITIONING</p>
-      <p class="serif" style="font-size:15pt; font-weight:700; line-height:1.4">웹과 같은 기능을,<br />휴대폰에서 끝까지 동작하게 만듭니다.</p>
-      <p class="small mt-s">팀 프로젝트 잼박스에서 모바일 앱을 혼자 맡았습니다. 웹 팀장이 만든 기능을 공용 C# 코드 위에서 앱으로 옮기고, 실제 휴대폰에서 써 보며 나온 문제(뒤로가기, 목록 끌기, 지도 가림)를 고쳤습니다.</p>
+      <p class="serif" style="font-size:17pt; font-weight:700; line-height:1.4">웹과 같은 기능을,<br />휴대폰에서 끝까지.</p>
     </div>
     <div class="card dark">
       <p class="label">APPLYING FOR</p>
-      <p style="font-size:14pt; font-weight:700; line-height:1.3">Junior Mobile App Developer</p>
-      <p style="font-size:8.6pt; color:#b9c2bf; margin-top:1.5mm">C# · .NET MAUI · 클라이언트 개발</p>
-      <p style="font-size:8pt; color:#b9c2bf; margin-top:5mm; padding-top:3mm; border-top:1px solid #39413f">포트폴리오 사이트 · Case Study · 커밋 근거<br />sungjinkim9504.github.io/Portfolio</p>
+      <p style="font-size:15pt; font-weight:700; line-height:1.3">Junior Mobile App Developer</p>
+      <p style="font-size:9pt; color:#b9c2bf; margin-top:2mm">C# · .NET MAUI · 클라이언트</p>
     </div>
   </div>
 
   <div class="grid3 mt-l">
-    <div class="stat"><b>40</b><span>내 커밋 (병합 제외 · 팀 전체 204)</span></div>
-    <div class="stat"><b>28</b><span>앱 화면 수 (라우트 기준)</span></div>
-    <div class="stat"><b>11<small style="font-size:12pt">주</small></b><span>개발 기간 2026.09.15 – 12.01</span></div>
+    <div class="stat"><b>40</b><span>내 커밋 (병합 제외)</span></div>
+    <div class="stat"><b>28</b><span>앱 화면</span></div>
+    <div class="stat"><b>11<small style="font-size:12pt">주</small></b><span>2026.09.15 – 12.01</span></div>
   </div>
 
-  <p class="label mt-l">CORE CAPABILITIES</p>
+  <p class="label mt-l">CORE</p>
   <table>
-    <thead><tr><th style="width:24%">역량</th><th>구체적으로 보여 줄 작업</th><th style="width:22%">증거</th></tr></thead>
+    <thead><tr><th style="width:28%">역량</th><th>한 일</th><th style="width:12%">쪽</th></tr></thead>
     <tbody>
-      <tr><td>웹 → 앱 기능 이식</td><td>공용 API 클라이언트를 그대로 쓰고, 웹 화면 8개를 복사·변환 규칙으로 옮김</td><td>06쪽 · <code>0f34e67</code></td></tr>
-      <tr><td>터치 · 지도 UX</td><td>목록 시트 세 자리 고정, 손 뗀 높이·속도로 자리 결정, touchcancel 처리</td><td>07쪽 · <code>4b08f10</code></td></tr>
-      <tr><td>기기 기능</td><td>안드로이드 뒤로가기(나중에 연 것부터 닫기), GPS, 카메라, SNS 로그인</td><td>08쪽 · <code>7923df3</code></td></tr>
-      <tr><td>API 연동</td><td>토큰 갱신 후 재시도, 비회원도 읽는 화면, 앱 버전 확인 API 추가</td><td>09쪽</td></tr>
-      <tr><td>검증 습관</td><td>병합 직후 빌드, 390×844 원격 조작·캡처, 받은 APK 버전 확인</td><td>11쪽</td></tr>
+      <tr><td>웹 → 앱 이식</td><td>리뷰·커뮤니티까지 웹 전 기능을 앱으로</td><td>07</td></tr>
+      <tr><td>터치 · 지도 UX</td><td>목록 시트 3단 고정</td><td>08</td></tr>
+      <tr><td>기기 기능</td><td>안드로이드 뒤로가기, GPS, 카메라</td><td>09</td></tr>
+      <tr><td>API 연동</td><td>토큰 인증, 앱 버전 API 추가</td><td>06</td></tr>
     </tbody>
   </table>
-
-  <div class="card soft mt">
-    <p style="font-weight:700; font-size:9pt">이 문서의 읽는 순서</p>
-    <p class="small" style="margin-top:1mm">03 프로젝트 비교 → 04–05 잼박스 개요·역할 → 06 구조 → 07–10 핵심 사례 → 11–13 문제 해결·검증·회고 → 14 증거 목록 → 15 연락처. 수치는 2026.12.01 저장소에서 직접 센 값이며, 측정하지 않은 성능 수치는 적지 않았습니다.</p>
-  </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>02 — 15</span></div>
+  <p class="tiny mt">수치는 2026.12.01 저장소에서 직접 센 값입니다.</p>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>02 — 12</span></div>
 </section>
 
-<!-- 03 대표 프로젝트 -->
+<!-- 03 프로젝트 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">02 / SELECTED WORK</p>
-  <h2 class="title">대표 프로젝트 한눈에 보기</h2>
-  <p class="lead">팀 프로젝트 하나를 깊게, 개인 사이트를 보조로 정리했습니다. 두 프로젝트가 보여 주는 역량을 나눴습니다.</p>
+  <p class="eyebrow mono">02 / PROJECTS</p>
+  <h2 class="title">프로젝트</h2>
+  <p class="lead">대표 1개 + 보조 1개.</p>
 
-  <div class="card" style="display:grid; grid-template-columns: 44mm 1fr; gap:6mm; padding:6mm">
-    <figure class="phone"><img src="../img/screens/recommend-multi.jpg" alt="종류 여러 개 고르기" /></figure>
+  <div class="card" style="display:grid; grid-template-columns: 46mm 1fr; gap:7mm; padding:7mm">
+    <figure class="phone"><img src="../img/screens/recommend-multi.jpg" alt="" /></figure>
     <div>
-      <p class="label">PROJECT 01 / TEAM · MOBILE APP</p>
-      <p style="font-size:17pt; font-weight:800">잼박스 <span style="font-size:11pt; color:var(--ink-3); font-weight:600">JamBox</span></p>
-      <p class="small mt-s">열면 바로 주변 놀거리를 추천하고, 친구와 투표로 갈 곳을 정하고, 다녀온 곳을 기록·리뷰하는 웹·앱 서비스</p>
-      <div style="border-top:1px solid var(--line); margin:4mm 0 3mm"></div>
-      <p class="label gray">MY OWNERSHIP</p>
-      <p class="small">앱 화면 전체 · 기기 기능(GPS·카메라·뒤로가기) · 앱 쪽 API 연동 · 앱 버전 확인 API</p>
-      <p class="label gray mt-s">KEY DECISION</p>
-      <p class="small">웹과 같은 C# 모델·API 클라이언트(JamBox.Core·Shared)는 그대로 쓰고, 휴대폰에서만 생기는 문제는 앱 쪽에서 해결</p>
-      <p class="label gray mt-s">STACK</p>
-      <p class="small">C# · .NET MAUI Blazor Hybrid · JS interop(네이버 지도) · ASP.NET Core API · Supabase Auth · AWS</p>
+      <p class="label">PROJECT 01 / TEAM</p>
+      <p style="font-size:18pt; font-weight:800">잼박스 <span style="font-size:11pt; color:var(--ink-3); font-weight:600">JamBox</span></p>
+      <p class="small mt-s">놀거리 추천 · 친구와 투표 · 기록·리뷰 웹·앱 서비스</p>
+      <ul class="big-list mt">
+        <li><b>ROLE</b><span>모바일 앱 전담</span></li>
+        <li><b>TEAM</b><span>3명 · 2026.09 – 12</span></li>
+        <li><b>STACK</b><span>C# · .NET MAUI · JS interop</span></li>
+        <li><b>KEY</b><span>웹과 공용 C# 코드 사용, 휴대폰 문제는 앱에서 해결</span></li>
+      </ul>
     </div>
   </div>
 
-  <div class="card mt-s" style="display:grid; grid-template-columns: 1fr 1fr; gap:6mm; padding:6mm">
-    <div>
-      <p class="label">PROJECT 02 / PERSONAL</p>
-      <p style="font-size:15pt; font-weight:800">포트폴리오 사이트</p>
-      <p class="small mt-s">프레임워크 없이 HTML · CSS · JavaScript로 직접 만든 사이트 (GitHub Pages)</p>
-    </div>
-    <div>
-      <p class="label gray">MY OWNERSHIP</p>
-      <p class="small">기획 · 디자인 · 구현 · 배포 전부</p>
-      <p class="label gray mt-s">KEY DECISION</p>
-      <p class="small">휴대폰 390px에서 가로 스크롤 없음, 기기 설정에 맞춘 다크 모드, 글자 대비 4.5:1 이상, 본문 바로가기</p>
-    </div>
+  <div class="card mt" style="padding:7mm">
+    <p class="label">PROJECT 02 / PERSONAL</p>
+    <p style="font-size:15pt; font-weight:800">포트폴리오 사이트</p>
+    <ul class="big-list mt-s">
+      <li><b>ROLE</b><span>기획 · 디자인 · 구현 · 배포</span></li>
+      <li><b>STACK</b><span>HTML · CSS · JavaScript · GitHub Pages</span></li>
+      <li><b>KEY</b><span>390px 반응형 · 다크 모드 · 대비 4.5:1</span></li>
+    </ul>
   </div>
-
-  <p class="label mt">EVIDENCE MAP</p>
-  <table>
-    <thead><tr><th style="width:20%">검토 대상</th><th>잼박스 앱</th><th style="width:34%">포트폴리오 사이트</th></tr></thead>
-    <tbody>
-      <tr><td>화면 · 흐름</td><td>웹 기능 이식 범위, 축제 상단 6줄 → 4줄 정리</td><td>10초 소개 → 프로젝트 → Case Study</td></tr>
-      <tr><td>상태 · 상호작용</td><td>목록 시트 세 자리, 뒤로가기 처리 순서</td><td>분야별 보기 필터, 메뉴 강조</td></tr>
-      <tr><td>기기 · 접근성</td><td>GPS·카메라·보안 저장소, 터치 처리</td><td>키보드 포커스, 움직임 줄이기</td></tr>
-      <tr><td>검증</td><td>Windows·Android 빌드, 원격 조작 화면 확인</td><td>390px·다크 모드에서 직접 확인</td></tr>
-    </tbody>
-  </table>
-  <p class="tiny mt-s">팀 저장소(MoonHakCheol/Neuromin-Jambox)는 비공개로 바뀌어, 근거는 커밋 번호로 적었습니다.</p>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>03 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>03 — 12</span></div>
 </section>
 
 <!-- 04 잼박스 개요 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
   <p class="eyebrow mono">03 / CASE STUDY · JAMBOX</p>
-  <h2 class="title">잼박스 | 웹 기능을 스마트폰에서 쓰이게</h2>
-  <p class="lead">팀 뇌파민의 놀거리 서비스에서 모바일 앱을 전담했습니다. 웹이 바뀌면 앱도 같아야 했습니다.</p>
+  <h2 class="title">잼박스 앱</h2>
+  <p class="lead">웹에 생긴 기능을 앱에서도 똑같이 쓰게 만들었습니다.</p>
 
   <div class="grid4">
-    <figure class="phone"><img src="../img/screens/today-chips.jpg" alt="" /><figcaption><b>SCR-01</b>오늘의 추천 조건</figcaption></figure>
-    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="" /><figcaption><b>SCR-02</b>겹친 마커 묶기</figcaption></figure>
-    <figure class="phone"><img src="../img/screens/festival-kinds.jpg" alt="" /><figcaption><b>SCR-03</b>축제 종류</figcaption></figure>
-    <figure class="phone"><img src="../img/screens/community-write.jpg" alt="" /><figcaption><b>SCR-04</b>커뮤니티 · 같이 가요</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/today-chips.jpg" alt="" /><figcaption>오늘의 추천</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="" /><figcaption>장소 추천 지도</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/festival-kinds.jpg" alt="" /><figcaption>축제</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/community-write.jpg" alt="" /><figcaption>커뮤니티</figcaption></figure>
   </div>
-  <p class="tiny" style="margin-top:2mm">앱 실제 화면(Windows 앱을 휴대폰 크기 390×844로 띄워 배포 서버에 연결해 캡처, 2026.12.01). 위치는 홍대입구역으로 정해 둠.</p>
 
-  <div class="grid2 mt">
-    <div>
-      <p class="label">THE PROBLEM</p>
-      <p class="h3">웹이 2주 동안 9번 바뀌었고, 앱은 혼자 따라가야 했다.</p>
-      <p class="small">11.17 ~ 11.30 사이 v0.10.0 ~ v0.15.0 릴리스가 9번 나왔습니다. 웹에는 리뷰·커뮤니티 화면이 한꺼번에 생기고, 휴대폰에서는 웹에 없는 문제(뒤로가기, 목록 끌기)가 따로 생겼습니다.</p>
+  <div class="grid2 mt-l">
+    <div class="card">
+      <p class="label">PROBLEM</p>
+      <p class="h3">웹이 2주 동안 9번 바뀜</p>
+      <p class="small">v0.10 → v0.15 · 앱은 나 혼자</p>
     </div>
-    <div>
-      <p class="label">MY RESPONSIBILITY</p>
-      <p class="h3">앱 화면 전체와 기기 기능, 앱 쪽 API 연동.</p>
-      <p class="small">서버·DB 설계, 웹 화면, AWS 배포, v0.10 이후 서명된 APK 빌드는 팀장이 했고 내 성과로 적지 않았습니다.</p>
+    <div class="card soft">
+      <p class="label">MY ROLE</p>
+      <p class="h3">앱 화면 · 기기 기능 · API 연동</p>
+      <p class="small">서버·DB·웹·배포는 팀장</p>
     </div>
   </div>
 
-  <div class="grid3 mt" style="border-top:1px solid var(--line); padding-top:4mm">
-    <div><p class="label gray">TEAM</p><p style="font-weight:700; font-size:11pt">3명</p><p class="tiny">웹·서버 팀장 문학철 / 앱 김성진</p></div>
-    <div><p class="label gray">PERIOD</p><p style="font-weight:700; font-size:11pt">2026.09.15 – 12.01</p><p class="tiny">11주 · 내 첫 커밋 ~ v0.15 반영</p></div>
-    <div><p class="label gray">OWNERSHIP</p><p style="font-weight:700; font-size:11pt">Mobile App</p><p class="tiny">UI · Device · API 연동</p></div>
+  <div class="grid3 mt" style="border-top:1px solid var(--line); padding-top:5mm">
+    <div><p class="label gray">TEAM</p><p style="font-weight:700; font-size:12pt">3명</p></div>
+    <div><p class="label gray">PERIOD</p><p style="font-weight:700; font-size:12pt">11주</p></div>
+    <div><p class="label gray">SCREENS</p><p style="font-weight:700; font-size:12pt">28개</p></div>
   </div>
-
-  <div class="card soft mt">
-    <p style="font-weight:700; font-size:9pt">주요 기능</p>
-    <p class="small" style="margin-top:1mm">장소 추천 지도 · 오늘의 추천 · 오늘 뭐하지? 코스 뽑기 · 같이 정하기 투표 · 축제(공공데이터)와 축제 도장판 · 놀이 일지 · 잼박스 리뷰·커뮤니티·신고 관리 · AI 화면 팁 · 성인 확인 — 모두 웹과 앱에서 같은 기능</p>
-  </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>04 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>04 — 12</span></div>
 </section>
 
 <!-- 05 역할 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">04 / ROLE BOUNDARY</p>
-  <h2 class="title">팀이 한 일과 내가 한 일을 나눴습니다</h2>
-  <p class="lead">팀 성과를 내 성과로 적지 않도록, 영역마다 담당을 갈라 적었습니다.</p>
+  <p class="eyebrow mono">04 / ROLE</p>
+  <h2 class="title">팀장 vs 나</h2>
+  <p class="lead">팀 성과와 내 성과를 나눴습니다.</p>
 
   <table>
-    <thead><tr><th style="width:15%">영역</th><th style="width:38%">팀 (주로 팀장)</th><th>나</th></tr></thead>
+    <thead><tr><th style="width:18%">영역</th><th style="width:38%">팀장</th><th>나</th></tr></thead>
     <tbody>
-      <tr><td>화면</td><td>웹(Blazor Web App) 화면과 디자인</td><td>앱 화면 전체 — 웹 기능을 옮기고 휴대폰에 맞게 배치</td></tr>
-      <tr><td>기기 기능</td><td>—</td><td>GPS 위치, 카메라 촬영, 보안 저장소, 공유 시트, 안드로이드 뒤로가기</td></tr>
-      <tr><td>서버 · DB</td><td>API·DB 설계와 구현, AWS 배포</td><td>앱의 API 연동, 앱 버전 확인 API 추가, 인증 방식 변경에 맞춘 앱 수정</td></tr>
-      <tr><td>배포</td><td>웹 배포(EC2), 릴리스, v0.10 이후 서명된 Release APK·앱 안 업데이트</td><td>v0.9.2까지 Release APK·AAB 빌드와 버전 규칙, 이후 소스 반영과 빌드·화면 확인</td></tr>
-      <tr><td>문서</td><td>요구사항·아키텍처·API 명세</td><td>학교 AWS 계정 설정 순서(docs/09-2), 앱 관련 요구사항 상태 갱신</td></tr>
+      <tr><td>화면</td><td>웹 화면</td><td>앱 화면 전체</td></tr>
+      <tr><td>기기</td><td>—</td><td>GPS · 카메라 · 뒤로가기 · 터치</td></tr>
+      <tr><td>서버</td><td>API · DB · AWS</td><td>앱 API 연동 · 앱 버전 API</td></tr>
+      <tr><td>배포</td><td>v0.10~ Release APK</td><td>v0.9.2까지 Release APK</td></tr>
     </tbody>
   </table>
 
-  <p class="label mt-l">MY TIMELINE · 내가 만든 앱 기능</p>
-  <table class="plain">
-    <tbody>
-      <tr><td class="mono" style="width:15%; color:var(--jade); font-weight:700">09.15–17</td><td>첫 화면 · 네이버 지도 위 내 주변 놀거리</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">09.28–10.06</td><td>로그인·회원가입, 카카오·구글 SNS 로그인(구글은 시스템 브라우저)</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">10.13–10.18</td><td>장소 추천 필터 확장, 놀이 일지(사진·별점), AI 화면 팁, 성인 확인(카메라)</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">10.19–10.26</td><td>축제 메뉴, 토큰 기반 본인 확인 대응, 오늘 뭐하지?·같이 정하기·축제 도장판(GPS)</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">11.16</td><td>팀원 수정 요청 v0.9.2 — 뒤로가기, 팁은 눌러야 열림, 업데이트 안내, 앱 이름 Jambox</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">11.18–11.23</td><td>축제 상단 6줄 → 4줄, 목록 되돌아감 수정 → 시트 세 자리 고정, 앱 아이콘·시작 화면</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">11.25–11.30</td><td>장소 종류 최대 5개 고르기·쇼핑 묶음·축제 지도 가까운 순, 오늘의 추천 조건 칩</td></tr>
-      <tr><td class="mono" style="color:var(--jade); font-weight:700">12.01</td><td>웹 v0.14·v0.15를 앱에 — 리뷰·커뮤니티·신고 관리, 일지 공개·사진 5장, 마커 "+N"</td></tr>
-    </tbody>
-  </table>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>05 — 15</span></div>
+  <p class="label mt-l">TIMELINE</p>
+  <ul class="big-list">
+    <li><b>09.17</b><span>지도 위 내 주변 놀거리</span></li>
+    <li><b>10.06</b><span>카카오 · 구글 로그인</span></li>
+    <li><b>10.19–26</b><span>축제 · 투표 · 도장판 · 코스 뽑기</span></li>
+    <li><b>11.16</b><span>뒤로가기 · 업데이트 안내 (v0.9.2)</span></li>
+    <li><b>11.23–30</b><span>목록 3단 · 앱 아이콘 · 종류 여러 개 · 추천 조건</span></li>
+    <li><b>12.01</b><span>리뷰 · 커뮤니티 · 신고</span></li>
+  </ul>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>05 — 12</span></div>
 </section>
 
 <!-- 06 구조 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
   <p class="eyebrow mono">05 / ARCHITECTURE</p>
-  <h2 class="title">앱과 웹이 같은 C# 코드와 같은 API를 씁니다</h2>
-  <p class="lead">공용 모델·API 클라이언트를 함께 쓰기 때문에, 서버가 바뀌면 앱이 먼저 깨지고 웹 기능은 빠르게 옮길 수 있습니다.</p>
+  <h2 class="title">구조</h2>
+  <p class="lead">앱과 웹이 같은 C# 코드, 같은 API를 씁니다.</p>
 
   <div class="card" style="padding:4mm">
     <svg viewBox="0 0 680 400" width="100%" role="img" aria-label="앱과 웹이 공용 코드로 같은 API를 부르는 구조">
       <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8b928f"/></marker></defs>
-      <rect class="box me" x="16" y="30" width="190" height="104" rx="8"/>
-      <text class="bn" x="30" y="54">모바일 앱 · 내 담당</text>
-      <text class="bt" x="30" y="74">.NET MAUI Blazor Hybrid</text>
-      <text class="bq" x="30" y="92">GPS · 카메라 · 뒤로가기 · sheet.js</text>
-      <text class="bq" x="30" y="108">Release → 배포 서버</text>
-      <text class="bq" x="30" y="124">Debug → 10.0.2.2:5199</text>
+      <rect class="box me" x="16" y="30" width="190" height="90" rx="8"/>
+      <text class="bn" x="30" y="56">모바일 앱 · 내 담당</text>
+      <text class="bt" x="30" y="78">.NET MAUI Blazor Hybrid</text>
+      <text class="bq" x="30" y="98">GPS · 카메라 · 뒤로가기</text>
       <rect class="box" x="16" y="160" width="190" height="72" rx="8"/>
-      <text class="bn" x="30" y="184">웹 · 팀장 담당</text>
-      <text class="bt" x="30" y="204">Blazor Web App</text>
-      <text class="bq" x="30" y="220">새 기능이 먼저 생기는 곳</text>
-      <rect class="box share" x="16" y="262" width="190" height="104" rx="8"/>
-      <text class="bn" x="30" y="286">공용 코드 (앱·웹 함께)</text>
-      <text class="bt" x="30" y="306">JamBox.Core — 모델·규칙</text>
-      <text class="bt" x="30" y="324">JamBox.Shared — API 클라이언트</text>
-      <text class="bq" x="30" y="342">IReviewClient · ICommunityClient …</text>
-      <text class="bq" x="30" y="358">바뀌면 병합 직후 앱 빌드로 확인</text>
-      <path class="ln" d="M206 82H250V150H286" marker-end="url(#ar)"/>
+      <text class="bn" x="30" y="186">웹 · 팀장</text>
+      <text class="bt" x="30" y="208">Blazor Web App</text>
+      <rect class="box share" x="16" y="272" width="190" height="84" rx="8"/>
+      <text class="bn" x="30" y="298">공용 코드</text>
+      <text class="bt" x="30" y="320">JamBox.Core · 모델</text>
+      <text class="bt" x="30" y="340">JamBox.Shared · API 클라이언트</text>
+      <path class="ln" d="M206 75H250V150H286" marker-end="url(#ar)"/>
       <path class="ln" d="M206 196H250V170H286" marker-end="url(#ar)"/>
-      <path class="ln" d="M111 134V146" stroke-dasharray="3 3"/>
-      <path class="ln" d="M111 232V262" stroke-dasharray="3 3"/>
+      <path class="ln" d="M111 120V160" stroke-dasharray="3 3"/>
+      <path class="ln" d="M111 232V272" stroke-dasharray="3 3"/>
       <rect class="box" x="286" y="44" width="170" height="60" rx="8"/>
-      <text class="bn" x="300" y="68">AWS EC2</text>
-      <text class="bq" x="300" y="88">nginx · HTTPS</text>
+      <text class="bn" x="300" y="70">AWS EC2</text>
+      <text class="bq" x="300" y="90">nginx · HTTPS</text>
       <path class="ln" d="M371 104V122" marker-end="url(#ar)"/>
-      <rect class="box" x="286" y="124" width="170" height="126" rx="8"/>
-      <text class="bn" x="300" y="148">JamBox.Api</text>
-      <text class="bt" x="300" y="168">ASP.NET Core Minimal API</text>
-      <text class="bq" x="300" y="188">외부 서비스 키는 서버에만</text>
-      <text class="bq" x="300" y="206">토큰으로 본인 확인</text>
-      <rect class="box me" x="296" y="216" width="150" height="24" rx="5"/>
-      <text class="bq" x="304" y="232" style="fill:#0d6559; font-weight:700">/api/app-version · 내가 추가</text>
+      <rect class="box" x="286" y="124" width="170" height="116" rx="8"/>
+      <text class="bn" x="300" y="150">JamBox.Api</text>
+      <text class="bt" x="300" y="172">ASP.NET Core</text>
+      <text class="bq" x="300" y="192">외부 키는 서버에만</text>
+      <rect class="box me" x="296" y="206" width="150" height="24" rx="5"/>
+      <text class="bq" x="304" y="222" style="fill:#0d6559; font-weight:700">/api/app-version · 내가 추가</text>
       <g>
-        <path class="ln" d="M456 186H490V48H510" marker-end="url(#ar)"/>
-        <path class="ln" d="M456 186H490V104H510" marker-end="url(#ar)"/>
-        <path class="ln" d="M456 186H490V160H510" marker-end="url(#ar)"/>
-        <path class="ln" d="M456 186H490V216H510" marker-end="url(#ar)"/>
-        <path class="ln" d="M456 186H490V272H510" marker-end="url(#ar)"/>
-        <path class="ln" d="M456 186H490V328H510" marker-end="url(#ar)"/>
+        <path class="ln" d="M456 182H490V52H510" marker-end="url(#ar)"/>
+        <path class="ln" d="M456 182H490V112H510" marker-end="url(#ar)"/>
+        <path class="ln" d="M456 182H490V172H510" marker-end="url(#ar)"/>
+        <path class="ln" d="M456 182H490V232H510" marker-end="url(#ar)"/>
+        <path class="ln" d="M456 182H490V292H510" marker-end="url(#ar)"/>
       </g>
       <g>
-        <rect class="box" x="510" y="28" width="156" height="42" rx="7"/><text class="bn" x="522" y="46">Supabase Auth</text><text class="bq" x="522" y="62">이메일·구글·카카오 로그인</text>
-        <rect class="box" x="510" y="84" width="156" height="42" rx="7"/><text class="bn" x="522" y="102">RDS PostgreSQL</text><text class="bq" x="522" y="118">일지·투표·리뷰·커뮤니티</text>
-        <rect class="box" x="510" y="140" width="156" height="42" rx="7"/><text class="bn" x="522" y="158">Amazon S3</text><text class="bq" x="522" y="174">사진 · APK 내려받기</text>
-        <rect class="box" x="510" y="196" width="156" height="42" rx="7"/><text class="bn" x="522" y="214">카카오 로컬 API</text><text class="bq" x="522" y="230">주변 장소 검색</text>
-        <rect class="box" x="510" y="252" width="156" height="42" rx="7"/><text class="bn" x="522" y="270">관광공사 TourAPI</text><text class="bq" x="522" y="286">축제 정보(공공데이터)</text>
-        <rect class="box" x="510" y="308" width="156" height="42" rx="7"/><text class="bn" x="522" y="326">Amazon Bedrock</text><text class="bq" x="522" y="342">AI 화면 팁</text>
+        <rect class="box" x="510" y="32" width="156" height="40" rx="7"/><text class="bn" x="522" y="57">Supabase Auth</text>
+        <rect class="box" x="510" y="92" width="156" height="40" rx="7"/><text class="bn" x="522" y="117">RDS PostgreSQL</text>
+        <rect class="box" x="510" y="152" width="156" height="40" rx="7"/><text class="bn" x="522" y="177">Amazon S3</text>
+        <rect class="box" x="510" y="212" width="156" height="40" rx="7"/><text class="bn" x="522" y="237">카카오 · 관광공사 API</text>
+        <rect class="box" x="510" y="272" width="156" height="40" rx="7"/><text class="bn" x="522" y="297">Amazon Bedrock</text>
       </g>
-      <text class="bq" x="286" y="290">초록 = 내가 만든 부분</text>
-      <text class="bq" x="286" y="306">노랑 = 앱·웹 공용 코드</text>
+      <text class="bq" x="286" y="300">초록 = 내 담당</text>
+      <text class="bq" x="286" y="318">노랑 = 앱·웹 공용</text>
     </svg>
   </div>
 
-  <p class="label mt">REQUEST FLOW · 장소 추천에서 'PC방 외 3' 찾기</p>
-  <div class="flow">
-    <div><b>01 위치</b><span>정해 둔 위치가 있으면 그것, 없으면 기기 GPS</span></div>
-    <div><b>02 요청</b><span>고른 종류마다 공용 클라이언트로 따로 요청(반경은 종류별)</span></div>
-    <div><b>03 서버</b><span>API가 서버 키로 카카오 로컬 API를 불러 거리순 반환</span></div>
-    <div><b>04 합치기</b><span>같은 곳은 한 번만, 가까운 순으로 섞고 종류별 '더 보기' 기억</span></div>
-    <div><b>05 지도</b><span>JS interop으로 번호 마커, 겹치면 "+N"으로 묶음</span></div>
+  <div class="grid2 mt">
+    <div>
+      <p class="label">GET /api/app-version · 내가 추가</p>
+<pre>200 OK
+{ <span class="k">"latest"</span>: "0.15.0", <span class="k">"downloadUrl"</span>: "…" }</pre>
+      <p class="small mt-s">서버 설정값만 바꾸면 업데이트 안내</p>
+    </div>
+    <div>
+      <p class="label">토큰 인증 규칙</p>
+<pre>401 → 토큰 갱신 → 한 번 더
+    → 실패 시 다시 로그인</pre>
+      <p class="small mt-s">본인 전용 호출을 한 함수로 통일</p>
+    </div>
   </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>06 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>06 — 12</span></div>
 </section>
 
 <!-- 07 웹→앱 이식 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">06 / WEB → APP PORTING</p>
-  <h2 class="title">같은 기능을 다시 짜지 않고 옮기는 방법을 정했습니다</h2>
-  <p class="lead">v0.15에서 웹에 리뷰·커뮤니티·신고 화면 8개가 한꺼번에 생겼을 때, 새로 쓰지 않고 복사한 뒤 앱 규칙을 기계적으로 적용했습니다.</p>
+  <p class="eyebrow mono">06 / WEB → APP</p>
+  <h2 class="title">웹 기능을 앱으로</h2>
+  <p class="lead">다시 짜지 않고, 복사한 뒤 앱 규칙으로 바꿨습니다.</p>
 
   <div class="flow">
-    <div><b>01 비교</b><span>릴리스 태그 사이 웹 변경을 git diff로 목록화</span></div>
-    <div><b>02 공용 코드</b><span>IReviewClient·ICommunityClient를 앱 DI에 등록</span></div>
-    <div><b>03 복사·변환</b><span>스크립트로 화면 복사 + 변환 규칙 적용</span></div>
-    <div><b>04 앱 전용</b><span>비회원 읽기 토큰, 뒤로가기 등록, 진입 메뉴</span></div>
-    <div><b>05 확인</b><span>Windows·Android 빌드, 배포 서버로 화면 확인</span></div>
+    <div><b>01 비교</b><span>웹 변경 목록화</span></div>
+    <div><b>02 공용 코드</b><span>API 클라이언트 재사용</span></div>
+    <div><b>03 변환</b><span>화면 복사 + 규칙 적용</span></div>
+    <div><b>04 확인</b><span>빌드 · 화면 확인</span></div>
   </div>
 
-  <p class="label mt-l">CONVERSION RULES · 웹을 앱으로 바꿀 때 지킨 규칙</p>
+  <p class="label mt-l">변환 규칙</p>
   <table>
-    <thead><tr><th style="width:30%">웹</th><th style="width:30%">앱</th><th>이유</th></tr></thead>
+    <thead><tr><th style="width:36%">웹</th><th style="width:30%">앱</th><th>이유</th></tr></thead>
     <tbody>
-      <tr><td><code>:hover</code></td><td><code>:active</code></td><td>휴대폰에는 마우스 올림이 없다 — 누르는 동안 반응</td></tr>
-      <tr><td>max-width 720–820px 가운데</td><td>560px + 양옆 20px, 아래 110px</td><td>휴대폰 폭, 아래 팁 버튼·투표 막대에 가리지 않게</td></tr>
-      <tr><td>사진 <code>target="_blank"</code> 링크</td><td>사진만 표시</td><td>앱에서 외부 브라우저로 튕겨 나가지 않게</td></tr>
-      <tr><td><code>@media (max-width:640px)</code></td><td>기본 규칙으로 풀기</td><td>앱은 항상 휴대폰 폭</td></tr>
+      <tr><td><code>:hover</code></td><td><code>:active</code></td><td>휴대폰엔 마우스 없음</td></tr>
+      <tr><td>넓은 화면 레이아웃</td><td>560px 휴대폰 폭</td><td>앱은 항상 폰 화면</td></tr>
+      <tr><td>새 창 링크</td><td>제거</td><td>앱 밖으로 안 나가게</td></tr>
     </tbody>
   </table>
 
-  <div class="grid2 mt" style="grid-template-columns: 1fr 1fr; align-items:start">
-    <div>
-      <p class="label">PORTED BY RELEASE</p>
-      <table class="plain">
-        <tbody>
-          <tr><td class="mono" style="width:24%; font-weight:700">v0.12–13</td><td>종류 최대 5개·쇼핑 묶음·축제 지도 가까운 순 <code>c659928</code></td></tr>
-          <tr><td class="mono" style="font-weight:700">v0.13</td><td>오늘의 추천 조건 칩 <code>150a00c</code></td></tr>
-          <tr><td class="mono" style="font-weight:700">v0.14</td><td>축제 종류·상세 정리·마커 "+N"</td></tr>
-          <tr><td class="mono" style="font-weight:700">v0.15</td><td>리뷰·커뮤니티·신고 관리·일지 공개/사진 5장 <code>0f34e67</code></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div>
-      <p class="label">손으로 고친 차이 · 비회원도 읽는 화면</p>
-<pre><span class="c">// 리뷰 목록은 누구나 보되, 로그인했으면 '도움돼요 누름'까지
-// 받는다. 토큰이 만료돼 갱신도 실패하면 비회원으로 다시 읽는다.</span>
-<span class="k">public async</span> Task&lt;T&gt; CallOptionalAsync&lt;T&gt;(
-    Func&lt;string?, Task&lt;T&gt;&gt; call)
-{
-    <span class="k">if</span> (!IsLoggedIn) <span class="k">return await</span> call(<span class="k">null</span>);
-    <span class="k">try</span> { <span class="k">return await</span> CallWithTokenAsync(t =&gt; call(t)); }
-    <span class="k">catch</span> (UnauthorizedAccessException)
-    { <span class="k">return await</span> call(<span class="k">null</span>); }
-}</pre>
-    </div>
-  </div>
-  <p class="tiny mt-s">AuthState.cs (앱) — 웹에 같은 이름의 함수가 있어, 앱 쪽에 같은 동작으로 추가했습니다.</p>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>07 — 15</span></div>
+  <p class="label mt-l">반영한 웹 기능</p>
+  <ul class="big-list">
+    <li><b>v0.12–13</b><span>장소 종류 여러 개 · 오늘의 추천 조건</span></li>
+    <li><b>v0.14</b><span>축제 종류 · 상세 정리 · 마커 "+N"</span></li>
+    <li><b>v0.15</b><span>리뷰 · 커뮤니티 · 신고 (화면 8개)</span></li>
+  </ul>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>07 — 12</span></div>
 </section>
 
 <!-- 08 지도 시트 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">07 / MAP UX · BEFORE → AFTER</p>
-  <h2 class="title">끌어 내린 목록이 다시 올라오지 않게</h2>
-  <p class="lead">실제 휴대폰에서 "목록을 내려도 다시 올라와 지도를 못 본다"는 의견을 두 번 받았고, 두 번째에는 시트 자체를 다시 설계했습니다.</p>
+  <p class="eyebrow mono">07 / MAP UX</p>
+  <h2 class="title">목록 시트 3단 고정</h2>
+  <p class="lead">내려도 다시 올라오던 목록 → 원하는 높이에 멈춤.</p>
 
-  <div style="display:grid; grid-template-columns: 1fr 41mm 41mm; gap:5mm; align-items:start">
+  <div style="display:grid; grid-template-columns: 1fr 42mm 42mm; gap:5mm; align-items:start">
     <div>
       <div class="card" style="background:#fbefed; border-color:#efd3cf">
-        <p class="label" style="color:#a3483d">BEFORE · 11.18 이전</p>
-        <p class="h3">두 자리(기본·펼침)뿐</p>
-        <ul class="dots small">
-          <li>끄는 도중 WebView가 터치를 가져가면 <code>touchcancel</code>이 와서 끌기가 마무리되지 않음</li>
-          <li>끌기 직후 손잡이 클릭이 한 번 더 들어와 상태가 되돌아감</li>
-          <li>끝까지 내려도 멈출 자리가 없어 기본 높이로 복귀</li>
-        </ul>
+        <p class="label" style="color:#a3483d">BEFORE</p>
+        <p class="h3">2단 · 되돌아감</p>
+        <p class="small">끄는 중 터치를 뺏기면(touchcancel) 원래대로</p>
       </div>
       <div class="card soft mt-s">
-        <p class="label">AFTER · 11.18 수정 → 11.23 세 자리</p>
+        <p class="label">AFTER</p>
         <p class="h3">내림 · 기본 · 펼침</p>
-        <ul class="dots small">
-          <li>touchend·touchcancel 모두 같은 기준으로 마무리, 끌기 직후 클릭 무시</li>
-          <li>손 뗀 높이에서 가장 가까운 자리, 빠르게 튕기면 그 방향으로 한 칸</li>
-          <li>내림에서도 검색 줄·필터가 보여 지도를 크게 둔 채 종류 변경</li>
-        </ul>
+        <p class="small">손 뗀 높이·속도로 자리 결정</p>
       </div>
     </div>
-    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="" /><figcaption><b>기본</b>목록 + 지도</figcaption></figure>
-    <figure class="phone"><img src="../img/screens/sheet-min.jpg" alt="" /><figcaption><b>내림</b>지도를 크게</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/recommend-cluster.jpg" alt="" /><figcaption>기본</figcaption></figure>
+    <figure class="phone"><img src="../img/screens/sheet-min.jpg" alt="" /><figcaption>내림 — 지도 크게</figcaption></figure>
   </div>
 
-  <p class="label mt">SELECTED IMPLEMENTATION · sheet.js</p>
-<pre><span class="c">// 끌기가 끝나면 손 뗀 높이·속도로 멈출 자리를 정한다.
-// touchend와 touchcancel 모두 여기로 와서, 되돌아가 버리지 않는다.</span>
-<span class="k">function</span> finish(d, timeStamp) {
+  <p class="label mt-l">sheet.js</p>
+<pre><span class="k">function</span> finish(d, timeStamp) {
     <span class="k">const</span> speed = d.dy / Math.max(1, timeStamp - d.t);
-    <span class="k">const</span> at = d.h - d.dy;                       <span class="c">// 손 뗀 높이</span>
-    <span class="k">let</span> to = d.stops.reduce((best, h, i) =&gt;     <span class="c">// 가장 가까운 자리</span>
-        Math.abs(h - at) &lt; Math.abs(d.stops[best] - at) ? i : best, 0);
-    <span class="k">if</span> (speed &gt; FLICK) to = Math.max(MIN, Math.min(to, d.from - 1));      <span class="c">// 아래로 튕김</span>
-    <span class="k">else if</span> (speed &lt; -FLICK) to = Math.min(FULL, Math.max(to, d.from + 1)); <span class="c">// 위로 튕김</span>
-    d.panel.classList.toggle(<span class="k">'is-expanded'</span>, to === FULL);
-    d.page.classList.toggle(<span class="k">'is-sheet-min'</span>, to === MIN);
-    guardUntil = Date.now() + GUARD;            <span class="c">// 끌기 직후 클릭 무시</span>
-    <span class="k">if</span> (to !== d.from) apply(d.panel, d.from, to); <span class="c">// Blazor 상태 맞춤</span>
+    <span class="k">const</span> at = d.h - d.dy;                          <span class="c">// 손 뗀 높이</span>
+    <span class="k">let</span> to = nearest(d.stops, at);                 <span class="c">// 가장 가까운 자리</span>
+    <span class="k">if</span> (speed &gt; FLICK) to = Math.max(MIN, d.from - 1);  <span class="c">// 아래로 튕김</span>
+    <span class="k">else if</span> (speed &lt; -FLICK) to = Math.min(FULL, d.from + 1);
+    apply(d.panel, d.from, to);                     <span class="c">// touchend·touchcancel 공통</span>
 }</pre>
-
-  <div class="grid3 mt-s">
-    <div class="card"><p class="label">FEEDBACK</p><p class="small">손을 뗀 곳에서 가장 가까운 자리로 부드럽게 이동</p></div>
-    <div class="card"><p class="label">CONTROL</p><p class="small">빠르게 튕기면 한 칸 — 의도한 방향을 우선</p></div>
-    <div class="card"><p class="label">VALIDATION</p><p class="small">터치 흉내 끌기: 320px → 펼침, 20px → 그대로, 끝까지 → 내림</p></div>
-  </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>08 — 15</span></div>
+  <p class="tiny mt-s">간추린 코드 · 커밋 4b08f10</p>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>08 — 12</span></div>
 </section>
 
 <!-- 09 뒤로가기 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">08 / ANDROID BACK BUTTON</p>
-  <h2 class="title">뒤로가기 한 번에 앱이 꺼지던 문제</h2>
-  <p class="lead">앱 화면 전체가 WebView 하나라서, 기본 동작으로는 화면 기록을 모른 채 앱이 바로 종료됐습니다(팀원 제보, v0.9.2).</p>
+  <p class="eyebrow mono">08 / ANDROID BACK</p>
+  <h2 class="title">뒤로가기 처리</h2>
+  <p class="lead">뒤로가기 한 번에 앱이 꺼지던 문제 → 열린 것부터 닫기.</p>
 
-  <div class="grid2" style="align-items:start">
-    <div>
-      <p class="label">ALTERNATIVES</p>
-      <table class="plain">
-        <tbody>
-          <tr><td style="width:36%; font-weight:700">브라우저 기록만 되돌리기</td><td>팁 카드·필터 창이 열려 있어도 화면이 넘어가 버림</td></tr>
-          <tr><td style="font-weight:700">화면마다 따로 처리</td><td>중복이 많고, 새 화면에서 빠뜨리기 쉬움</td></tr>
-          <tr><td style="font-weight:700; color:var(--jade)">선택: 등록식 처리</td><td>펼친 것이 스스로 '닫기'를 등록하고, 나중에 열린 것부터 닫는다. 없으면 화면 이동</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div>
-      <p class="label">SELECTED IMPLEMENTATION · BackButton.cs</p>
-<pre><span class="c">// ① 펼쳐진 것(팁·필터·펼친 목록)을 나중에 연 것부터 닫고
-// ② 없으면 이전 화면으로. 둘 다 못 하면 false → '한 번 더'</span>
-<span class="k">public static bool</span> Handle()
+<pre><span class="k">public static bool</span> Handle()
 {
+    <span class="c">// ① 나중에 열린 것(팁·필터)부터 닫기</span>
     <span class="k">for</span> (<span class="k">var</span> i = Overlays.Count - 1; i &gt;= 0; i--)
-    {
         <span class="k">if</span> (Overlays[i]()) <span class="k">return true</span>;
-    }
+    <span class="c">// ② 없으면 이전 화면으로</span>
     <span class="k">return</span> Navigate?.Invoke() ?? <span class="k">false</span>;
-}
-
-<span class="c">// 화면에서는: 열 때 등록, 화면을 떠나면 Dispose로 해제</span>
-_back = BackButton.Register(() =&gt; CloseIfOpen());</pre>
-    </div>
-  </div>
-
-  <p class="label mt-l">BEHAVIOR CONTRACT · 상황별 동작</p>
-  <table>
-    <thead><tr><th style="width:32%">상황</th><th>뒤로가기를 누르면</th><th style="width:28%">이유</th></tr></thead>
-    <tbody>
-      <tr><td>팁 카드·필터·팝업이 열림</td><td>나중에 열린 것부터 하나씩 닫는다</td><td>사용자가 보고 있는 것부터</td></tr>
-      <tr><td>일지 작성 중</td><td>화면을 벗어나지 않는다</td><td>입력한 내용을 지키려고</td></tr>
-      <tr><td>하단 탭 화면</td><td>홈으로 간다</td><td>탭 사이 기록이 쌓이지 않게</td></tr>
-      <tr><td>그 밖의 화면</td><td>이전 화면으로 간다</td><td>일반 앱과 같은 기대</td></tr>
-      <tr><td>홈 · 로그인</td><td>2초 안에 한 번 더 누르면 앱을 뒤로 보낸다</td><td>실수로 나가는 것 방지</td></tr>
-    </tbody>
-  </table>
-  <div class="card gold mt">
-    <p style="font-weight:700; font-size:9pt">한계</p>
-    <p class="small" style="margin-top:1mm">Android 빌드는 경고·오류 0으로 확인했지만, 이 PC의 에뮬레이터가 켜지지 않아 실제 기기에서는 팀원 사용으로만 확인했습니다. 화면별 점검표는 아직 만들지 않았습니다.</p>
-  </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>09 — 15</span></div>
-</section>
-
-<!-- 10 API·데이터 -->
-<section class="page">
-  <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">09 / API CONTRACT · DATA</p>
-  <h2 class="title">앱이 지키는 API 계약과 데이터 제약</h2>
-  <p class="lead">서버 대부분은 팀장이 만들었고, 나는 앱 쪽 호출 규칙과 앱 버전 API를 맡았습니다.</p>
-
-  <div class="grid2" style="align-items:start">
-    <div>
-      <p class="label">GET /api/app-version · 내가 추가</p>
-<pre>HTTP/1.1 200 OK
-{
-  <span class="k">"latest"</span>: "0.15.0",
-  <span class="k">"downloadUrl"</span>: "…/download/jambox.apk"
 }</pre>
-      <ul class="dots small mt-s">
-        <li>값은 서버 설정 <code>AppVersion:Latest</code>에서 — 새 APK를 내면 앱 수정 없이 서버 값만 바꾼다</li>
-        <li>켜질 때 한 번, 5초 안에 답이 없거나 실패하면 조용히 넘어간다</li>
-        <li>버전은 숫자로 비교(0.9.2 &lt; 0.10.0)</li>
-        <li>내려받기·설치는 팀장이 v0.12.1에서 이어 붙였다</li>
-      </ul>
-    </div>
-    <div>
-      <p class="label">토큰으로 본인 확인하는 호출</p>
-<pre>GET /api/auth/me
-Authorization: Bearer &lt;access token&gt;
 
-200 → 내 정보
-401 → 리프레시 토큰으로 갱신 후 한 번 더
-      그래도 실패 → "다시 로그인해 주세요"</pre>
-      <ul class="dots small mt-s">
-        <li>'사용자 id로 조회'가 보안 때문에 '토큰으로 본인 확인'으로 바뀌어, 본인 전용 호출을 한 함수(<code>CallWithTokenAsync</code>)로 감쌌다</li>
-        <li>SNS 첫 가입자는 정보 입력 전까지 로그인 상태로 두지 않는다</li>
-      </ul>
-    </div>
-  </div>
-
-  <p class="label mt-l">CONSTRAINTS · DB 제약이 앱에서 드러나는 방식</p>
+  <p class="label mt-l">동작</p>
   <table>
-    <thead><tr><th style="width:36%">DB 제약 (설계: 팀장)</th><th>앱에서 어떻게 지키는가 (구현: 나)</th></tr></thead>
+    <thead><tr><th style="width:36%">상황</th><th>뒤로가기</th></tr></thead>
     <tbody>
-      <tr><td>poll_votes (poll_id, voter_hash) 기본 키</td><td>로그인 없이 투표해도 한 기기는 한 표 — 기기마다 만든 투표자 키를 보관, 다시 투표하면 표가 바뀜</td></tr>
-      <tr><td>festival_stamps (user_id, festival_id) 기본 키</td><td>한 축제에 도장은 한 번 — 이미 찍었으면 '도장 찍음 · 날짜'</td></tr>
-      <tr><td>journal_entries rating 1–5, 메모 500자</td><td>양식도 별점 5개·남은 글자 수로 같은 범위를 지켜 서버 오류 전에 막음</td></tr>
-      <tr><td>일지 사진 최대 5장 (JournalRules.MaxPhotos)</td><td>남은 자리만큼만 고르게 하고 '사진 0/5장' 표시, 공용 규칙 상수를 그대로 사용</td></tr>
+      <tr><td>팁 · 필터가 열림</td><td>그것부터 닫기</td></tr>
+      <tr><td>일지 작성 중</td><td>화면 유지 (입력 보호)</td></tr>
+      <tr><td>탭 화면</td><td>홈으로</td></tr>
+      <tr><td>홈</td><td>2초 안에 두 번 → 종료</td></tr>
     </tbody>
   </table>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>10 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>09 — 12</span></div>
 </section>
 
-<!-- 11 트러블슈팅 -->
+<!-- 10 문제 해결 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">10 / TROUBLESHOOTING</p>
-  <h2 class="title">해결이 아니라 검증까지 적었습니다</h2>
-  <p class="lead">모든 사례를 증상 → 원인 → 결정 → 검증 순서로 적고, 확인하지 못한 것은 못 했다고 적었습니다.</p>
+  <p class="eyebrow mono">09 / TROUBLESHOOTING</p>
+  <h2 class="title">문제 해결</h2>
+  <p class="lead">원인 → 해결 → 확인.</p>
 
   <div class="grid2">
     <div class="card">
-      <p class="h3">팀장 브랜치를 병합하자 앱 빌드가 깨짐</p>
+      <p class="h3">목록이 다시 올라옴</p>
       <dl class="steps">
-        <dt>SYMPTOM</dt><dd>공용 인증 클라이언트의 메서드가 사라져 앱이 컴파일되지 않음</dd>
-        <dt>CAUSE</dt><dd>보안 강화로 내 정보 조회가 토큰 기반으로 바뀌고 반환 형식도 바뀜</dd>
-        <dt>DECISION</dt><dd>모든 호출을 토큰 방식으로, SNS 가입 대기·중복 가입 안내 추가</dd>
-        <dt>VALIDATION</dt><dd>앱 빌드 통과. 이후 '병합 직후 앱 빌드'를 작업 규칙으로</dd>
+        <dt>CAUSE</dt><dd>WebView가 터치를 가져감</dd>
+        <dt>FIX</dt><dd>touchcancel 처리 → 3단 고정</dd>
+        <dt>CHECK</dt><dd>터치 흉내 끌기</dd>
       </dl>
     </div>
     <div class="card">
-      <p class="h3">지도에 추천 장소가 하나도 안 보임</p>
+      <p class="h3">병합 후 앱 빌드 깨짐</p>
       <dl class="steps">
-        <dt>SYMPTOM</dt><dd>장소 추천 화면의 지도와 목록이 비어 있음</dd>
-        <dt>CAUSE</dt><dd>네이버 지도는 등록한 주소에서만 인증 — 웹이 등록 안 된 포트로 실행됨</dd>
-        <dt>DECISION</dt><dd>웹을 등록 포트 5080으로, 앱은 WebView 주소 등록 여부 확인</dd>
-        <dt>VALIDATION</dt><dd>지도·목록 표시 확인, 팀장이 5080을 기본 설정으로 반영</dd>
+        <dt>CAUSE</dt><dd>공용 인증 코드 변경</dd>
+        <dt>FIX</dt><dd>앱 호출을 토큰 방식으로</dd>
+        <dt>CHECK</dt><dd>병합 직후 빌드를 규칙화</dd>
       </dl>
     </div>
     <div class="card">
-      <p class="h3">로그인과 모든 데이터 기능이 한꺼번에 멈춤</p>
+      <p class="h3">지도가 비어 있음</p>
       <dl class="steps">
-        <dt>SYMPTOM</dt><dd>로그인·일지·투표가 모두 실패, 코드 변경은 없음</dd>
-        <dt>CAUSE</dt><dd>DNS 조회 결과 Supabase 주소가 '존재하지 않음' — 무료 플랜 일시 정지</dd>
-        <dt>DECISION</dt><dd>코드를 고치지 않고 팀장에게 프로젝트 복구 요청</dd>
-        <dt>VALIDATION</dt><dd>복구 후 API를 하나씩 호출 — 장소·축제 200, 틀린 비밀번호 401</dd>
+        <dt>CAUSE</dt><dd>지도 미등록 포트로 실행</dd>
+        <dt>FIX</dt><dd>등록 포트 5080으로 통일</dd>
+        <dt>CHECK</dt><dd>지도·목록 표시</dd>
       </dl>
     </div>
     <div class="card">
-      <p class="h3">리뷰·커뮤니티를 내 PC에서 확인할 수 없음</p>
+      <p class="h3">로그인·데이터 전부 멈춤</p>
       <dl class="steps">
-        <dt>SYMPTOM</dt><dd>앱에 옮긴 리뷰·커뮤니티가 로컬 API에서 503만 보임</dd>
-        <dt>CAUSE</dt><dd>이 기능은 RDS가 필요한데, 내 PC의 API는 DB 접속 정보 없이 켜짐</dd>
-        <dt>DECISION</dt><dd>배포 서버를 부르는 Windows Release 빌드로 확인, 실제 데이터라 쓰기는 생략</dd>
-        <dt>VALIDATION</dt><dd>탭 3개·빈 목록·공연 칩 10개·리뷰 양식 확인. <b>쓰기는 미확인</b></dd>
-      </dl>
-    </div>
-    <div class="card">
-      <p class="h3">Windows 앱 버전이 '1.0.0.1'로 표시됨</p>
-      <dl class="steps">
-        <dt>SYMPTOM</dt><dd>버전을 올렸는데 마이 화면에 1.0.0.1</dd>
-        <dt>CAUSE</dt><dd>패키지 없이 실행하면 매니페스트 기본값을 읽음(Android는 정상)</dd>
-        <dt>DECISION</dt><dd>Windows에서만 어셈블리 버전을 읽도록 분기</dd>
-        <dt>VALIDATION</dt><dd>원격 디버깅으로 화면 문구 확인, APK는 aapt로 versionName 확인</dd>
-      </dl>
-    </div>
-    <div class="card">
-      <p class="h3">학교 AWS 계정에서 접근 키를 만들 수 없음</p>
-      <dl class="steps">
-        <dt>SYMPTOM</dt><dd>S3 업로드에 키가 필요한데 키 발급·IAM 사용자 생성이 막힘</dd>
-        <dt>CAUSE</dt><dd>미리 정한 IAM 역할만 쓰게 제한된 계정 정책</dd>
-        <dt>DECISION</dt><dd>키를 비우면 서버 IAM 역할로 S3 접근 — EC2 인스턴스 프로필 사용</dd>
-        <dt>VALIDATION</dt><dd>설정 순서를 팀 문서(docs/09-2)로 남김, 팀은 AWS로 배포 완료</dd>
+        <dt>CAUSE</dt><dd>DNS 확인 — Supabase 일시 정지</dd>
+        <dt>FIX</dt><dd>코드 수정 없이 복구 요청</dd>
+        <dt>CHECK</dt><dd>API별 200·401 확인</dd>
       </dl>
     </div>
   </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>11 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>10 — 12</span></div>
 </section>
 
-<!-- 12 검증 -->
+<!-- 11 검증·회고 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">11 / VERIFICATION · DELIVERY</p>
-  <h2 class="title">확인한 것과 확인하지 못한 것을 나눴습니다</h2>
-  <p class="lead">자동 테스트는 없어서, 직접 조작해 확인한 범위를 방법과 함께 적었습니다.</p>
+  <p class="eyebrow mono">10 / VERIFY · RETRO</p>
+  <h2 class="title">검증과 회고</h2>
+  <p class="lead">확인한 것과 못 한 것을 나눴습니다.</p>
 
   <div class="flow">
-    <div><b>BRANCH</b><span>내 브랜치, 팀장 변경 먼저 병합</span></div>
-    <div><b>BUILD</b><span>Windows·Android 둘 다, 경고·오류 0</span></div>
-    <div><b>CHECK</b><span>Windows 앱을 390×844로 띄워 원격 조작·캡처</span></div>
-    <div><b>RELEASE</b><span>서명 키 통일 후 팀장 PC에서 빌드, 받은 APK 확인</span></div>
-    <div><b>MERGE</b><span>팀장이 main 병합 → 릴리스</span></div>
+    <div><b>BUILD</b><span>Windows·Android 오류 0</span></div>
+    <div><b>CHECK</b><span>390×844 원격 조작</span></div>
+    <div><b>RELEASE</b><span>받은 APK 버전 확인</span></div>
+    <div><b>MERGE</b><span>팀장 main 병합</span></div>
   </div>
 
-  <p class="label mt-l">CHECKED · 직접 확인한 항목</p>
-  <table>
-    <thead><tr><th style="width:24%">기능</th><th style="width:40%">방법</th><th>결과</th></tr></thead>
-    <tbody>
-      <tr><td>업데이트 안내</td><td>로컬 API 최신 버전을 0.9.2로 두고 0.9.1 앱 실행</td><td>팝업 표시, '나중에'로 닫힘</td></tr>
-      <tr><td>목록 시트</td><td>터치를 흉내 낸 끌기 (원격 디버깅)</td><td>세 자리에 멈춤, 되돌아가지 않음</td></tr>
-      <tr><td>겹친 마커 묶기</td><td>홍대입구역 주변 PC방 15곳</td><td>"+43" "+2" 묶음, 누르면 확대</td></tr>
-      <tr><td>축제 종류</td><td>배포 서버 연결 Release 빌드</td><td>'공연' → 공연 10개만</td></tr>
-      <tr><td>리뷰 쓰기</td><td>축제 리뷰 화면 → 리뷰 쓰기</td><td>공개 기본 켜짐, 사진 0/5장</td></tr>
-      <tr><td>같이 갈 사람 찾기</td><td>축제 상세 → 커뮤니티 글쓰기</td><td>'같이 가요'·축제 이름 미리 채움</td></tr>
-      <tr><td>받은 APK</td><td>압축 풀어 파일·버전 확인(aapt)</td><td>내 수정이 포함된 버전인지 확인</td></tr>
-    </tbody>
-  </table>
-
-  <div class="grid2 mt" style="align-items:stretch">
+  <div class="grid2 mt-l" style="align-items:stretch">
+    <div class="card soft">
+      <p class="label">CHECKED</p>
+      <ul class="dots small">
+        <li>업데이트 팝업</li>
+        <li>목록 시트 3단</li>
+        <li>겹친 마커 "+N"</li>
+        <li>축제 종류 · 리뷰 양식 (실서버)</li>
+      </ul>
+    </div>
     <div class="card gold">
-      <p class="label" style="color:var(--gold)">NOT VERIFIED · 아직 못 한 것</p>
+      <p class="label" style="color:var(--gold)">NOT YET</p>
       <ul class="dots small">
-        <li>자동 테스트·CI 없음 — 공용 코드 변경은 병합 뒤에야 발견</li>
-        <li>리뷰·글 올리기·신고를 실제 서버에서 해 보지 않음</li>
-        <li>성능을 측정하지 않아 수치를 적지 않음</li>
-        <li>뒤로가기 실제 기기 점검표 없음</li>
+        <li>자동 테스트 · CI</li>
+        <li>리뷰·글 쓰기 실서버 확인</li>
+        <li>성능 측정</li>
       </ul>
     </div>
-    <figure class="phone" style="display:grid; grid-template-columns: 1fr 1fr; gap:4mm">
-      <img src="../img/screens/review-write.jpg" alt="리뷰 쓰기 양식" />
-      <img src="../img/screens/festival-kinds.jpg" alt="축제 종류 칩" />
-    </figure>
   </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>12 — 15</span></div>
-</section>
 
-<!-- 13 결정·회고 -->
-<section class="page">
-  <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">12 / DECISION LOG · RETROSPECTIVE</p>
-  <h2 class="title">결정의 근거와 아직 남은 문제도 기록합니다</h2>
-  <p class="lead">회고는 부족함을 감추는 곳이 아니라, 판단의 비용을 알고 있다는 증거로 적었습니다.</p>
-
-  <p class="label">DECISION LOG</p>
-  <table>
-    <thead><tr><th style="width:27%">결정</th><th style="width:37%">선택 이유</th><th>남은 제약 · 다음 검증</th></tr></thead>
-    <tbody>
-      <tr><td>뒤로가기 등록식 처리</td><td>새 화면도 등록 한 줄로 같은 규칙</td><td>화면별 실제 기기 점검표</td></tr>
-      <tr><td>업데이트 기준을 서버 설정에</td><td>GitHub 릴리스 API가 공개 응답을 안 줌(404)</td><td>서버가 꺼져 있으면 안내도 없음</td></tr>
-      <tr><td>목록 시트 세 자리</td><td>자유 높이는 어중간, 숨기면 필터가 사라짐</td><td>작은 화면에서 내림 높이 조정</td></tr>
-      <tr><td>웹 화면 복사 + 변환 규칙</td><td>빠르고 웹과 동작이 같다</td><td>같은 화면이 두 벌 — 공용 컴포넌트로</td></tr>
-      <tr><td>구글 로그인만 시스템 브라우저</td><td>구글은 앱 내장 WebView 로그인을 막음</td><td>카카오와 흐름이 달라 안내 필요</td></tr>
-      <tr><td>팁은 눌러야 열림</td><td>자동 팝업 → 하루 숨기기 → 팀원 의견으로 제거</td><td>처음 쓰는 사람이 팁을 모를 수 있음</td></tr>
-    </tbody>
-  </table>
-
-  <div class="grid2 mt-l" style="align-items:start">
-    <div>
-      <p class="label">NEXT · 다음에 할 일</p>
-      <ul class="dots small">
-        <li>PR마다 웹·앱 자동 빌드, 버전 비교·뒤로가기 순서 같은 로직에 단위 테스트</li>
-        <li>공용 Razor 컴포넌트 라이브러리로 화면까지 공유해 이식 자체를 줄이기</li>
-        <li>테스트 계정과 지울 수 있는 데이터로 쓰기·신고 흐름 점검</li>
-        <li>웹·앱 기능 대조표를 요구사항 문서에 두고 릴리스마다 갱신</li>
-      </ul>
-    </div>
-    <div>
-      <p class="label">배운 점</p>
-      <p class="small">직접 써 보며 불편한 점을 찾고 고치는 일이 UI/UX 수업에서 배운 것과 같았습니다. 오류가 나면 추측보다 네트워크 → 외부 서비스 → 코드 순서로 원인을 좁히는 습관을 들였습니다.</p>
-    </div>
-  </div>
+  <p class="label mt-l">NEXT</p>
+  <ul class="big-list">
+    <li><b>CI</b><span>PR마다 자동 빌드 · 단위 테스트</span></li>
+    <li><b>SHARE</b><span>공용 컴포넌트로 웹·앱 화면 공유</span></li>
+  </ul>
 
   <div class="card dark mt-l" style="padding:7mm">
-    <p class="label">PERSONAL ENGINEERING PRINCIPLE</p>
-    <p class="serif" style="font-size:15pt; font-weight:700; line-height:1.45">웹과 '같다'는 것은 화면이 같은 게 아니라,<br />휴대폰에서 끝까지 쓸 수 있다는 것.</p>
-    <p style="font-size:8.4pt; color:#b9c2bf; margin-top:3mm">그래서 기능을 옮긴 뒤에는 터치·뒤로가기·화면 폭처럼 휴대폰에서만 생기는 문제를 다시 확인합니다.</p>
+    <p class="serif" style="font-size:14pt; font-weight:700; line-height:1.45">웹과 '같다'는 건 화면이 아니라,<br />휴대폰에서 끝까지 쓸 수 있다는 것.</p>
   </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>13 — 15</span></div>
+  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>11 — 12</span></div>
 </section>
 
-<!-- 14 증거 목록 -->
+<!-- 12 연락처 -->
 <section class="page">
   <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">13 / EVIDENCE INDEX</p>
-  <h2 class="title">주장마다 확인할 수 있는 근거를 붙였습니다</h2>
-  <p class="lead">'잘했다'는 서술과 따로 볼 수 있는 커밋·화면·문서를 정리했습니다.</p>
-
-  <table>
-    <thead><tr><th style="width:22%">주장</th><th style="width:40%">근거</th><th>위치</th></tr></thead>
-    <tbody>
-      <tr><td>웹 v0.14·v0.15 이식</td><td>리뷰·커뮤니티·신고·일지 공개, 화면 복사·변환</td><td>커밋 <code>0f34e67</code> · SCR-03·04·07·08</td></tr>
-      <tr><td>목록 시트 세 자리</td><td>touchcancel 처리 → 세 자리 고정</td><td>커밋 <code>3d22262</code> · <code>4b08f10</code> · 08쪽</td></tr>
-      <tr><td>종류 여러 개 고르기</td><td>종류별 요청·합치기·종류별 더 보기</td><td>커밋 <code>c659928</code> · 사이트 SCR-02</td></tr>
-      <tr><td>오늘의 추천 조건</td><td>조건 칩 → 서버 추천에 전달</td><td>커밋 <code>150a00c</code> · SCR-01</td></tr>
-      <tr><td>뒤로가기·업데이트 안내</td><td>등록식 뒤로가기, 앱 버전 API</td><td>커밋 <code>7923df3</code> · 09·10쪽</td></tr>
-      <tr><td>앱 아이콘·시작 화면</td><td>웹 로고를 도형으로 다시 그려 안전 영역 안에</td><td>커밋 <code>bb8913f</code></td></tr>
-      <tr><td>학교 AWS 설정</td><td>접근 키 없이 IAM 역할로 S3</td><td>팀 문서 <code>docs/09-2</code> · 커밋 <code>609d149</code></td></tr>
-      <tr><td>협업 범위</td><td>내 커밋 40 / 팀 전체 204 (병합 제외)</td><td>브랜치 <code>dev/kimsungjin</code></td></tr>
-    </tbody>
-  </table>
-
-  <div class="card dark mt">
-    <p class="label">LINKS</p>
-    <table class="plain" style="color:#eef0ee">
-      <tbody>
-        <tr><td style="width:26%; color:#9aa3a0; border-color:#2c3331">포트폴리오 사이트</td><td style="border-color:#2c3331">sungjinkim9504.github.io/Portfolio</td></tr>
-        <tr><td style="color:#9aa3a0; border-color:#2c3331">잼박스 Case Study</td><td style="border-color:#2c3331">sungjinkim9504.github.io/Portfolio/jambox.html</td></tr>
-        <tr><td style="color:#9aa3a0; border-color:#2c3331">배포된 웹</td><td style="border-color:#2c3331">43-200-152-229.sslip.io</td></tr>
-        <tr><td style="color:#9aa3a0; border-color:#2c3331">GitHub</td><td style="border-color:#2c3331">github.com/sungjinkim9504</td></tr>
-      </tbody>
-    </table>
-    <p style="font-size:7.6pt; color:#9aa3a0; margin-top:3mm">팀 저장소(MoonHakCheol/Neuromin-Jambox)는 비공개라 커밋 번호로 적었습니다. 열람이 필요하면 연락 주세요.</p>
-  </div>
-
-  <div class="grid2 mt">
-    <div class="card soft"><p style="font-weight:700; font-size:9pt">채용 담당자용</p><p class="small" style="margin-top:1mm">02–03쪽에서 지원 분야·역할·프로젝트를, 04–05쪽에서 담당 범위를 빠르게 볼 수 있습니다.</p></div>
-    <div class="card soft"><p style="font-weight:700; font-size:9pt">기술 면접관용</p><p class="small" style="margin-top:1mm">07–10쪽에서 이식 방법·터치 처리·뒤로가기·API 규칙을, 11–12쪽에서 검증 범위를 볼 수 있습니다.</p></div>
-  </div>
-  <div class="foot mono"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>14 — 15</span></div>
-</section>
-
-<!-- 15 연락처 -->
-<section class="page">
-  <div class="run mono"><span>김성진 / MOBILE APP DEVELOPER</span><span>PORTFOLIO · 2026</span></div>
-  <p class="eyebrow mono">14 / CONTACT · APPLICATION</p>
+  <p class="eyebrow mono">11 / CONTACT</p>
   <h1 class="serif" style="font-size:34pt; line-height:1.15; margin-top:10mm; letter-spacing:-.02em">Make it work<br />in the hand,<br /><span style="color:var(--jade)">not just on screen.</span></h1>
-  <p style="margin-top:7mm; font-size:10.5pt; color:var(--ink-2); max-width:160mm">웹에서 되는 기능이 휴대폰에서도 끝까지 동작하도록, 직접 써 보고 확인하는 앱 개발자가 되겠습니다.</p>
 
-  <p class="label mt-l">APPLICANT INFORMATION</p>
-  <table class="plain">
+  <table class="plain mt-l">
     <tbody>
       <tr><td style="width:24%; font-weight:700">NAME</td><td>김성진 / KIM SUNG JIN</td></tr>
       <tr><td style="font-weight:700">ROLE</td><td>Junior Mobile App Developer</td></tr>
-      <tr><td style="font-weight:700">FOCUS</td><td>C# · .NET MAUI Blazor Hybrid · JS interop · REST API 연동</td></tr>
       <tr><td style="font-weight:700">EDUCATION</td><td>컴퓨터공학과 3학년 · 학점 3.2</td></tr>
       <tr><td style="font-weight:700">EMAIL</td><td>lonskim9504@gmail.com</td></tr>
       <tr><td style="font-weight:700">GITHUB</td><td>github.com/sungjinkim9504</td></tr>
       <tr><td style="font-weight:700">PORTFOLIO</td><td>sungjinkim9504.github.io/Portfolio</td></tr>
-      <tr><td style="font-weight:700">PROJECT</td><td>잼박스(JamBox) · 팀 뇌파민 · 모바일 앱 전담</td></tr>
+      <tr><td style="font-weight:700">DEMO</td><td>43-200-152-229.sslip.io</td></tr>
     </tbody>
   </table>
+  <p class="tiny mt-s">팀 저장소는 비공개 — 근거는 커밋 번호로 표기했습니다.</p>
 
   <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; padding-bottom:6mm">
-    <p style="font-size:8.6pt; color:var(--ink-3)">Thank you for reviewing my work.<br /><b style="color:var(--ink)">KIM SUNG JIN · MOBILE APP DEVELOPER</b></p>
+    <p style="font-size:9pt; color:var(--ink-3)">Thank you for reviewing my work.</p>
     <span class="seal" style="width:18mm; height:18mm; font-size:13pt">성진</span>
   </div>
-  <div class="foot mono" style="margin-top:0"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>15 — 15</span></div>
+  <div class="foot mono" style="margin-top:0"><span>KIM SUNG JIN · MOBILE APP PORTFOLIO</span><span>12 — 12</span></div>
 </section>
 
 </body>
