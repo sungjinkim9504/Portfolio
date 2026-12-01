@@ -61,10 +61,11 @@
           <table class="table">
             <tbody>
               <tr><td>팀</td><td>뇌파민(Neuromin) 3명 — 팀장 문학철(웹·서버), 김성진(앱)</td></tr>
-              <tr><td>기간</td><td>2026.09.15 ~ 2026.11.16 (내 첫 커밋 ~ v0.9.2)</td></tr>
-              <tr><td>버전</td><td>v0.7.0 → v0.8.0(내 앱 작업이 main에 병합) → v0.9.0·v0.9.1(팀장: 실제 휴대폰용 빌드·AWS 배포) → v0.9.2(나: 수정 요청 반영)</td></tr>
-              <tr><td>주요 기능</td><td>장소 추천 지도, 오늘 뭐하지? 코스 뽑기, 같이 정하기 투표, 축제(공공데이터) · 축제 도장판, 놀이 일지, AI 화면 팁, 성인 확인</td></tr>
-              <tr><td>링크</td><td><a class="link" href="https://github.com/MoonHakCheol/Neuromin-Jambox" target="_blank" rel="noopener">GitHub 저장소 ↗</a> · <a class="link" href="https://3-34-126-158.sslip.io" target="_blank" rel="noopener">배포된 웹 ↗</a> · 내 브랜치 <code>dev/kimsungjin</code></td></tr>
+              <tr><td>기간</td><td>2026.09.15 ~ 2026.12.01 (내 첫 커밋 ~ 웹 v0.15 기능 앱 반영)</td></tr>
+              <tr><td>버전</td><td>v0.8.0(내 앱 작업 main 병합) → v0.9.x(팀장: AWS 배포 / 나: 수정 요청 v0.9.2) → v0.10~v0.13(팀장: 취향 추천·앱 안 업데이트 / 나: 지도 시트 3단·앱 아이콘·종류 여러 개·추천 조건) → v0.14·v0.15(팀장: 웹 리뷰·커뮤니티 / 나: 같은 기능을 앱에 반영, 병합 대기)</td></tr>
+              <tr><td>주요 기능</td><td>장소 추천 지도, 오늘의 추천, 오늘 뭐하지? 코스 뽑기, 같이 정하기 투표, 축제(공공데이터) · 축제 도장판, 놀이 일지, 잼박스 리뷰 · 커뮤니티 · 신고 관리, AI 화면 팁, 성인 확인</td></tr>
+              <tr><td>규모</td><td>내 커밋 40개(병합 제외, 팀장 164개) · 앱 화면(라우트) 28개 — 2026.12.01 저장소 기준</td></tr>
+              <tr><td>링크</td><td><a class="link" href="https://43-200-152-229.sslip.io" target="_blank" rel="noopener">배포된 웹 ↗</a> · 팀 저장소는 비공개(내 브랜치 <code>dev/kimsungjin</code>) — 아래 근거는 커밋 번호로 적었습니다</td></tr>
             </tbody>
           </table>
         </div>
@@ -84,7 +85,7 @@
               <tr><td>화면</td><td>웹(Blazor Web App) 화면과 디자인</td><td>앱 화면 전체 — 웹 기능을 앱으로 옮기고 휴대폰에 맞게 배치</td></tr>
               <tr><td>기기 기능</td><td>—</td><td>GPS 위치, 카메라 촬영, 보안 저장소, 공유 시트, 안드로이드 뒤로가기</td></tr>
               <tr><td>서버·DB</td><td>API·DB 설계와 구현, AWS 배포</td><td>앱의 API 연동, 앱 버전 확인 API 추가, 인증 방식 변경에 맞춘 앱 수정</td></tr>
-              <tr><td>배포</td><td>웹 배포(EC2), 릴리스 관리</td><td>앱 Release APK·AAB 빌드, 버전 규칙</td></tr>
+              <tr><td>배포</td><td>웹 배포(EC2), 릴리스 관리, v0.10 이후 서명된 Release APK 빌드·앱 안 업데이트</td><td>v0.9.2까지 앱 Release APK·AAB 빌드와 버전 규칙, 이후 소스 반영과 빌드·화면 확인</td></tr>
               <tr><td>문서</td><td>요구사항·아키텍처·API 명세</td><td>학교 AWS 계정 설정 순서(docs/09-2), 앱 관련 API 명세 보완</td></tr>
             </tbody>
           </table>
@@ -92,6 +93,11 @@
 
         <h3 class="sub"><span class="code">2.1</span>내가 만든 앱 기능</h3>
         <ol class="timeline">
+          <li><time datetime="2026-12-01">12.01</time><div><strong>웹 v0.14·v0.15 기능을 앱에 반영</strong><p>잼박스 리뷰(별점·사진 5장·도움돼요), 커뮤니티(피드·자유·같이 가요·댓글), 신고와 관리자 신고 관리, 축제 종류·상세 정리, 겹친 마커 "+N" — <code>0f34e67</code></p></div></li>
+          <li><time datetime="2026-11-30">11.30</time><div><strong>오늘의 추천 조건 칩</strong><p>실내·실외 / 혼자·여럿이를 골라 서버 추천에 전달 — <code>150a00c</code></p></div></li>
+          <li><time datetime="2026-11-25">11.25</time><div><strong>장소 종류 여러 개 고르기</strong><p>최대 5종류를 따로 찾아 같은 곳은 한 번만, 가까운 순으로 섞기 · 쇼핑 묶음 · 축제 지도 가까운 순 — <code>c659928</code></p></div></li>
+          <li><time datetime="2026-11-23">11.23</time><div><strong>지도 목록 시트 3단 고정 · 앱 아이콘</strong><p>내림·기본·펼침 세 자리에 멈춤, 기본 보라색 아이콘을 잼박스 로고로 — <code>4b08f10</code> · <code>bb8913f</code></p></div></li>
+          <li><time datetime="2026-11-18">11.18</time><div><strong>축제 상단 정리 · 목록 되돌아감 수정</strong><p>상단 6줄 → 4줄, 끌어 내린 목록이 다시 올라오던 문제 — <code>3d22262</code></p></div></li>
           <li><time datetime="2026-11-16">11.16</time><div><strong>팀원 수정 요청 반영 (v0.9.2)</strong><p>팁은 버튼을 눌러야 열림, 안드로이드 뒤로가기, 목록 끌어 올리기, 업데이트 안내 팝업, 앱 버전 표시, 앱 이름 Jambox</p></div></li>
           <li><time datetime="2026-11-09">11.09</time><div><strong>학교 AWS 계정 설정 문서</strong><p>접근 키를 쓸 수 없는 조건에 맞춘 콘솔 순서 정리</p></div></li>
           <li><time datetime="2026-10-26">10.26</time><div><strong>오늘 뭐하지? · 같이 정하기 · 축제 도장판</strong><p>코스 뽑기, 로그인 없이 투표 링크 공유, GPS로 축제 도장 찍기</p></div></li>
@@ -283,6 +289,22 @@ Authorization: Bearer &lt;access token&gt;
             </dl>
           </article>
           <article class="decision card">
+            <h3>지도 목록 시트: 두 자리 → 세 자리 고정</h3>
+            <dl>
+              <div><dt>상황</dt><dd>목록 시트가 '기본·펼침' 두 자리뿐이라, 지도를 크게 보고 싶어 끝까지 내려도 다시 기본 높이로 올라왔다(실제 휴대폰 사용 의견).</dd></div>
+              <div><dt>대안</dt><dd>① 시트를 완전히 숨기기 — 필터를 바꾸려면 다시 열어야 함 ② 높이를 자유롭게 두기 — 어중간한 높이에 멈춰 목록도 지도도 애매함</dd></div>
+              <div><dt>선택</dt><dd>내림(검색 줄·필터만)·기본·펼침 세 자리. 손 뗀 높이에서 가장 가까운 자리로, 빠르게 튕기면 그 방향으로 한 칸. 내림 상태에서도 필터가 보여 지도를 크게 둔 채 종류를 바꾼다.</dd></div>
+            </dl>
+          </article>
+          <article class="decision card">
+            <h3>웹 화면 이식: 다시 쓰지 않고 복사 + 앱 규칙으로 변환</h3>
+            <dl>
+              <div><dt>상황</dt><dd>v0.15에서 웹에 리뷰·커뮤니티·신고 화면 8개가 한꺼번에 생겼다. API 클라이언트와 모델은 공용 프로젝트(JamBox.Shared·Core)라 그대로 쓸 수 있었다.</dd></div>
+              <div><dt>대안</dt><dd>앱용으로 화면을 새로 작성 — 시간이 오래 걸리고 웹과 동작이 달라지기 쉬움</dd></div>
+              <div><dt>선택</dt><dd>웹 화면을 스크립트로 복사하면서 앱 규칙을 기계적으로 적용(이름공간, <code>:hover</code> → <code>:active</code>, 휴대폰 폭 560px·아래 여백, 새 창 링크 제거). 남은 차이(비회원도 읽는 화면의 토큰 처리 등)만 손으로 고쳤다.</dd></div>
+            </dl>
+          </article>
+          <article class="decision card">
             <h3>SNS 로그인: 카카오는 앱 안 WebView, 구글은 시스템 브라우저</h3>
             <dl>
               <div><dt>상황</dt><dd>같은 방식으로는 구글 로그인 페이지가 열리지 않았다(구글은 앱 내장 WebView 로그인을 정책상 막는다).</dd></div>
@@ -300,6 +322,24 @@ Authorization: Bearer &lt;access token&gt;
         <h2 class="section__title">트러블슈팅 — 해결이 아니라 검증까지</h2>
         <p class="section__lead">모든 사례를 증상 → 원인 → 결정 → 검증 순서로 적었습니다. 검증하지 못한 것은 못 했다고 적었습니다.</p>
         <div class="tsg">
+          <article class="card">
+            <h3>끌어 내린 목록이 다시 올라옴</h3>
+            <dl class="tsg__steps">
+              <div><dt>SYMPTOM</dt><dd>휴대폰에서 장소 추천 목록을 아래로 끌어 내려도 손을 떼면 원래 높이로 되돌아갔다.</dd></div>
+              <div><dt>CAUSE</dt><dd>끄는 도중 WebView가 터치를 가져가면 touchend 대신 touchcancel이 와서 끌기가 마무리되지 않았고, 끌기 직후 손잡이 클릭이 한 번 더 들어와 상태가 되돌아갔다.</dd></div>
+              <div><dt>DECISION</dt><dd>touchcancel도 touchend와 같은 기준으로 마무리, 끌기 직후 짧은 시간 클릭 무시, 손잡이에 <code>touch-action: none</code> (11.18). 휴대폰에서 다시 제보가 와 시트 자체를 세 자리 고정으로 바꿈(11.23).</dd></div>
+              <div><dt>VALIDATION</dt><dd>Windows 앱에 터치를 흉내 낸 끌기(320px → 펼침, 20px → 그대로, 끝까지 → 내림)로 확인. Release APK는 팀장이 빌드해 v0.11.2로 배포.</dd></div>
+            </dl>
+          </article>
+          <article class="card">
+            <h3>리뷰·커뮤니티를 내 PC에서 확인할 수 없음</h3>
+            <dl class="tsg__steps">
+              <div><dt>SYMPTOM</dt><dd>앱에 옮긴 리뷰·커뮤니티 화면이 로컬 API에서는 오류(503)만 보였다.</dd></div>
+              <div><dt>CAUSE</dt><dd>이 기능은 AWS RDS가 있어야 동작하는데, 내 PC의 API는 DB 접속 정보 없이 예전 저장소 방식으로 켜진다.</dd></div>
+              <div><dt>DECISION</dt><dd>배포 서버를 부르는 Windows Release 빌드로 화면을 확인. 글·리뷰 올리기는 팀의 실제 데이터라 하지 않았다.</dd></div>
+              <div><dt>VALIDATION</dt><dd>커뮤니티 탭 3개·빈 목록 안내, 축제 '공연' 칩 → 공연 10개만, 리뷰 쓰기 양식(공개 켜짐·사진 0/5), 겹친 마커 묶기 확인. <b>쓰기 동작은 아직 미확인</b>.</dd></div>
+            </dl>
+          </article>
           <article class="card">
             <h3>Windows 앱에서 버전이 '1.0.0.1'로 표시됨</h3>
             <dl class="tsg__steps">
@@ -367,8 +407,8 @@ Authorization: Bearer &lt;access token&gt;
           <li><b>Branch</b><span>내 브랜치에서 작업, 팀장 브랜치 먼저 병합</span></li>
           <li><b>Build</b><span>Windows·Android 둘 다 빌드, 경고·오류 0 확인</span></li>
           <li><b>Check</b><span>Windows 앱을 원격 디버깅으로 휴대폰 크기(390×844)로 띄워 화면 조작·캡처</span></li>
-          <li><b>Release</b><span>서명된 Release APK·AAB 빌드, 앱 이름·버전 확인(aapt)</span></li>
-          <li><b>Share</b><span>배포 폴더 교체·커밋, PR로 main 반영 → 팀장 릴리스</span></li>
+          <li><b>Release</b><span>v0.9.2까지 직접 빌드 → 이후 서명 키 통일로 팀장 PC에서만 빌드, 나는 받은 APK의 버전·포함 파일 확인(aapt)</span></li>
+          <li><b>Share</b><span>내 브랜치에 올리고 팀장이 main에 병합 → 릴리스</span></li>
         </ol>
         <div class="shot-pair" style="margin-top:28px">
           <img src="img/screens/update-popup.jpg" alt="업데이트 안내 팝업 — 새 버전이 나왔어요, 현재 0.9.1 → 최신 0.9.2, 나중에 · 업데이트 버튼" loading="lazy" />
@@ -377,7 +417,7 @@ Authorization: Bearer &lt;access token&gt;
             <p>같은 방법으로 팁이 저절로 뜨지 않는 것, 마이 화면 버전 표시, 목록을 끌어 올리고 내리는 동작(320px 끌기 → 펼침, 20px → 그대로)을 확인했습니다.</p>
           </div>
         </div>
-        <p class="note">자동 테스트와 CI는 아직 없습니다. 검증은 위처럼 직접 조작해 확인한 범위입니다. 측정한 성능 수치도 없어 적지 않았습니다.</p>
+        <p class="note">자동 테스트와 CI는 아직 없습니다. 검증은 위처럼 직접 조작해 확인한 범위이고, 배포 서버가 필요한 리뷰·커뮤니티는 읽기 화면까지만 확인했습니다. 측정한 성능 수치도 없어 적지 않았습니다.</p>
       </div>
     </section>
 
@@ -392,15 +432,15 @@ Authorization: Bearer &lt;access token&gt;
             <tbody>
               <tr><td>뒤로가기를 실제 휴대폰에서 확인하지 못함</td><td>실제 기기에서 홈·장소 추천·일지 화면 뒤로가기 점검</td></tr>
               <tr><td>자동 테스트·CI 없음 — 공용 코드 변경을 병합 뒤에야 발견</td><td>PR마다 웹·앱 자동 빌드, 버전 비교·뒤로가기 순서 같은 로직에 단위 테스트</td></tr>
-              <tr><td>웹 화면을 앱에 따로 옮겨 같은 작업을 두 번 함</td><td>공용 Razor 컴포넌트로 화면까지 더 공유</td></tr>
-              <tr><td>업데이트 버튼이 열 설치 파일 주소가 아직 없음</td><td>서버 설정에 APK 주소를 넣어 버튼 한 번으로 내려받게</td></tr>
-              <tr><td>개인화 추천·재미 도감은 준비 중 화면</td><td>일지 별점·찜·투표 결과로 취향 반영</td></tr>
+              <tr><td>웹 화면을 앱에 따로 옮겨 같은 작업을 두 번 함 — v0.15에서는 화면 8개를 복사·변환</td><td>공용 Razor 컴포넌트 라이브러리로 화면까지 공유해 이식 자체를 줄이기</td></tr>
+              <tr><td>리뷰·글 올리기를 실제 서버에서 확인하지 못함</td><td>테스트 계정과 지울 수 있는 테스트 데이터로 쓰기·신고 흐름 점검</td></tr>
+              <tr><td>웹이 바뀐 것을 사람이 비교해서 찾음</td><td>웹·앱 기능 대조표를 요구사항 문서에 두고 릴리스마다 갱신</td></tr>
             </tbody>
           </table>
         </div>
         <div class="project__links" style="margin-top:32px">
           <a class="btn btn--primary" href="index.html#projects">프로젝트 목록으로</a>
-          <a class="btn" href="https://github.com/MoonHakCheol/Neuromin-Jambox" target="_blank" rel="noopener">GitHub 저장소</a>
+          <a class="btn" href="files/김성진_Mobile_Portfolio_2026.pdf" download>PDF 포트폴리오</a>
         </div>
       </div>
     </section>
